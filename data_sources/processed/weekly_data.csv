@@ -59,3 +59,7 @@ week_start_date,source,metric_name,value
 2026-11-16,seatgeek,avg_event_score,0.74588181867
 2026-11-16,google_trends,search_interest_score,31.0
 2026-11-16,wikipedia_pageviews,pageview_count,14287.0
+2026-11-23,seatgeek,avg_event_popularity,0.8384788099222222
+2026-11-23,seatgeek,avg_event_score,0.7497611613555555
+2026-11-23,google_trends,search_interest_score,4.0
+2026-11-23,wikipedia_pageviews,pageview_count,23900.0
